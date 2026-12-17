@@ -10625,8 +10625,8 @@
     "team": "Boston Celtics",
     "yes": 0.83,
     "sport": "NBA",
-    "result": null,
-    "profit": null
+    "result": "W",
+    "profit": 0.17
   },
   {
     "date": "2026-12-16",
@@ -10634,8 +10634,8 @@
     "team": "Vegas Golden Knights",
     "yes": 0.69,
     "sport": "NHL",
-    "result": null,
-    "profit": null
+    "result": "L",
+    "profit": -0.69
   },
   {
     "date": "2026-12-16",
@@ -10652,8 +10652,8 @@
     "team": "Anaheim Ducks",
     "yes": 0.72,
     "sport": "NHL",
-    "result": null,
-    "profit": null
+    "result": "W",
+    "profit": 0.28
   },
   {
     "date": "2026-12-16",
@@ -10661,8 +10661,8 @@
     "team": "Colorado Avalanche",
     "yes": 0.69,
     "sport": "NHL",
-    "result": null,
-    "profit": null
+    "result": "W",
+    "profit": 0.31
   },
   {
     "date": "2026-12-16",
@@ -10670,8 +10670,8 @@
     "team": "Boston Celtics",
     "yes": 0.83,
     "sport": "NBA",
-    "result": null,
-    "profit": null
+    "result": "W",
+    "profit": 0.17
   },
   {
     "date": "2026-12-16",
@@ -10679,8 +10679,8 @@
     "team": "Vegas Golden Knights",
     "yes": 0.68,
     "sport": "NHL",
-    "result": null,
-    "profit": null
+    "result": "L",
+    "profit": -0.68
   },
   {
     "date": "2026-12-16",
@@ -10688,8 +10688,8 @@
     "team": "Anaheim Ducks",
     "yes": 0.71,
     "sport": "NHL",
-    "result": null,
-    "profit": null
+    "result": "W",
+    "profit": 0.29
   },
   {
     "date": "2026-12-16",
@@ -10697,14 +10697,59 @@
     "team": "Oklahoma City Thunder",
     "yes": 0.85,
     "sport": "NBA",
-    "result": null,
-    "profit": null
+    "result": "W",
+    "profit": 0.15
   },
   {
     "date": "2026-12-16",
     "ticker": "KXNHLGAME-26DEC16NYICOL-COL",
     "team": "Colorado Avalanche",
     "yes": 0.7,
+    "sport": "NHL",
+    "result": "W",
+    "profit": 0.3
+  },
+  {
+    "date": "2026-12-17",
+    "ticker": "KXNHLGAME-26DEC17DETWSH-WSH",
+    "team": "Washington Capitals",
+    "yes": 0.65,
+    "sport": "NHL",
+    "result": null,
+    "profit": null
+  },
+  {
+    "date": "2026-12-17",
+    "ticker": "KXNHLGAME-26DEC17CARUTA-CAR",
+    "team": "Carolina Hurricanes",
+    "yes": 0.66,
+    "sport": "NHL",
+    "result": null,
+    "profit": null
+  },
+  {
+    "date": "2026-12-17",
+    "ticker": "KXNBAGAME-26DEC17DALPHI-PHI",
+    "team": "Philadelphia 76ers",
+    "yes": 0.74,
+    "sport": "NBA",
+    "result": null,
+    "profit": null
+  },
+  {
+    "date": "2026-12-17",
+    "ticker": "KXNHLGAME-26DEC17CGYTB-TB",
+    "team": "TB",
+    "yes": 0.68,
+    "sport": "NHL",
+    "result": null,
+    "profit": null
+  },
+  {
+    "date": "2026-12-17",
+    "ticker": "KXNHLGAME-26DEC17TORNJ-NJ",
+    "team": "NJ",
+    "yes": 0.67,
     "sport": "NHL",
     "result": null,
     "profit": null
