@@ -10715,8 +10715,8 @@
     "team": "Washington Capitals",
     "yes": 0.65,
     "sport": "NHL",
-    "result": null,
-    "profit": null
+    "result": "L",
+    "profit": -0.65
   },
   {
     "date": "2026-12-17",
@@ -10724,8 +10724,8 @@
     "team": "Carolina Hurricanes",
     "yes": 0.66,
     "sport": "NHL",
-    "result": null,
-    "profit": null
+    "result": "L",
+    "profit": -0.66
   },
   {
     "date": "2026-12-17",
@@ -10733,8 +10733,8 @@
     "team": "Philadelphia 76ers",
     "yes": 0.74,
     "sport": "NBA",
-    "result": null,
-    "profit": null
+    "result": "W",
+    "profit": 0.26
   },
   {
     "date": "2026-12-17",
@@ -10750,6 +10750,51 @@
     "ticker": "KXNHLGAME-26DEC17TORNJ-NJ",
     "team": "NJ",
     "yes": 0.67,
+    "sport": "NHL",
+    "result": null,
+    "profit": null
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "KXNBAGAME-26DEC18UTABOS-BOS",
+    "team": "Boston Celtics",
+    "yes": 0.85,
+    "sport": "NBA",
+    "result": null,
+    "profit": null
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "KXNBAGAME-26DEC18LACMIA-MIA",
+    "team": "Miami Heat",
+    "yes": 0.83,
+    "sport": "NBA",
+    "result": null,
+    "profit": null
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "KXNBAGAME-26DEC18SACNOP-NOP",
+    "team": "New Orleans Pelicans",
+    "yes": 0.74,
+    "sport": "NBA",
+    "result": null,
+    "profit": null
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "KXNHLGAME-26DEC18CHIOTT-OTT",
+    "team": "Ottawa Senators",
+    "yes": 0.76,
+    "sport": "NHL",
+    "result": null,
+    "profit": null
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "KXNHLGAME-26DEC18SEAPIT-PIT",
+    "team": "Pittsburgh Penguins",
+    "yes": 0.64,
     "sport": "NHL",
     "result": null,
     "profit": null
