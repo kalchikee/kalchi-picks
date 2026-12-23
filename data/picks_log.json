@@ -10940,8 +10940,8 @@
     "team": "Dallas Stars",
     "yes": 0.68,
     "sport": "NHL",
-    "result": null,
-    "profit": null
+    "result": "W",
+    "profit": 0.32
   },
   {
     "date": "2026-12-22",
@@ -10949,8 +10949,8 @@
     "team": "Minnesota Wild",
     "yes": 0.65,
     "sport": "NHL",
-    "result": null,
-    "profit": null
+    "result": "L",
+    "profit": -0.65
   },
   {
     "date": "2026-12-22",
@@ -10976,6 +10976,51 @@
     "team": "Nashville Predators",
     "yes": 0.61,
     "sport": "NHL",
+    "result": "L",
+    "profit": -0.61
+  },
+  {
+    "date": "2026-12-23",
+    "ticker": "KXNBAGAME-26DEC23CHIMIA-MIA",
+    "team": "Miami Heat",
+    "yes": 0.76,
+    "sport": "NBA",
+    "result": null,
+    "profit": null
+  },
+  {
+    "date": "2026-12-23",
+    "ticker": "KXNBAGAME-26DEC23PORBOS-BOS",
+    "team": "Boston Celtics",
+    "yes": 0.81,
+    "sport": "NBA",
+    "result": null,
+    "profit": null
+  },
+  {
+    "date": "2026-12-23",
+    "ticker": "KXNBAGAME-26DEC23MINMIL-MIN",
+    "team": "Minnesota Timberwolves",
+    "yes": 0.8,
+    "sport": "NBA",
+    "result": null,
+    "profit": null
+  },
+  {
+    "date": "2026-12-23",
+    "ticker": "KXNBAGAME-26DEC23DENLAL-LAL",
+    "team": "LA Lakers",
+    "yes": 0.62,
+    "sport": "NBA",
+    "result": null,
+    "profit": null
+  },
+  {
+    "date": "2026-12-23",
+    "ticker": "KXNBAGAME-26DEC23DALSAC-DAL",
+    "team": "Dallas Mavericks",
+    "yes": 0.73,
+    "sport": "NBA",
     "result": null,
     "profit": null
   }
