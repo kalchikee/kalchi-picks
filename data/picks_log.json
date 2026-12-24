@@ -10985,8 +10985,8 @@
     "team": "Miami Heat",
     "yes": 0.76,
     "sport": "NBA",
-    "result": null,
-    "profit": null
+    "result": "L",
+    "profit": -0.76
   },
   {
     "date": "2026-12-23",
@@ -10994,8 +10994,8 @@
     "team": "Boston Celtics",
     "yes": 0.81,
     "sport": "NBA",
-    "result": null,
-    "profit": null
+    "result": "W",
+    "profit": 0.19
   },
   {
     "date": "2026-12-23",
@@ -11003,8 +11003,8 @@
     "team": "Minnesota Timberwolves",
     "yes": 0.8,
     "sport": "NBA",
-    "result": null,
-    "profit": null
+    "result": "W",
+    "profit": 0.2
   },
   {
     "date": "2026-12-23",
@@ -11012,8 +11012,8 @@
     "team": "LA Lakers",
     "yes": 0.62,
     "sport": "NBA",
-    "result": null,
-    "profit": null
+    "result": "L",
+    "profit": -0.62
   },
   {
     "date": "2026-12-23",
@@ -11021,7 +11021,7 @@
     "team": "Dallas Mavericks",
     "yes": 0.73,
     "sport": "NBA",
-    "result": null,
-    "profit": null
+    "result": "W",
+    "profit": 0.27
   }
 ]
