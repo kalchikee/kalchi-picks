@@ -11023,5 +11023,41 @@
     "sport": "NBA",
     "result": "W",
     "profit": 0.27
+  },
+  {
+    "date": "2026-12-25",
+    "ticker": "KXNBAGAME-26DEC25SASNYK-SAS",
+    "team": "San Antonio Spurs",
+    "yes": 0.69,
+    "sport": "NBA",
+    "result": null,
+    "profit": null
+  },
+  {
+    "date": "2026-12-25",
+    "ticker": "KXNBAGAME-26DEC25MIABOS-BOS",
+    "team": "Boston Celtics",
+    "yes": 0.68,
+    "sport": "NBA",
+    "result": null,
+    "profit": null
+  },
+  {
+    "date": "2026-12-25",
+    "ticker": "KXNBAGAME-26DEC25OKCMIN-MIN",
+    "team": "Minnesota Timberwolves",
+    "yes": 0.63,
+    "sport": "NBA",
+    "result": null,
+    "profit": null
+  },
+  {
+    "date": "2026-12-25",
+    "ticker": "KXNBAGAME-26DEC25DENGSW-DEN",
+    "team": "Denver Nuggets",
+    "yes": 0.64,
+    "sport": "NBA",
+    "result": null,
+    "profit": null
   }
 ]
