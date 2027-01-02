@@ -11336,8 +11336,8 @@
     "team": "Boston Celtics",
     "yes": 0.78,
     "sport": "NBA",
-    "result": null,
-    "profit": null
+    "result": "L",
+    "profit": -0.78
   },
   {
     "date": "2027-01-01",
@@ -11345,8 +11345,8 @@
     "team": "Minnesota Wild",
     "yes": 0.69,
     "sport": "NHL",
-    "result": null,
-    "profit": null
+    "result": "W",
+    "profit": 0.31
   },
   {
     "date": "2027-01-01",
@@ -11354,8 +11354,8 @@
     "team": "Toronto Raptors",
     "yes": 0.79,
     "sport": "NBA",
-    "result": null,
-    "profit": null
+    "result": "W",
+    "profit": 0.21
   },
   {
     "date": "2027-01-01",
@@ -11371,6 +11371,51 @@
     "ticker": "KXNBAGAME-27JAN01ORLDET-DET",
     "team": "Detroit Pistons",
     "yes": 0.7,
+    "sport": "NBA",
+    "result": "W",
+    "profit": 0.3
+  },
+  {
+    "date": "2027-01-02",
+    "ticker": "KXNHLGAME-27JAN02NSHCAR-CAR",
+    "team": "Carolina Hurricanes",
+    "yes": 0.78,
+    "sport": "NHL",
+    "result": null,
+    "profit": null
+  },
+  {
+    "date": "2027-01-02",
+    "ticker": "KXNBAGAME-27JAN02LALCHI-LAL",
+    "team": "LA Lakers",
+    "yes": 0.73,
+    "sport": "NBA",
+    "result": null,
+    "profit": null
+  },
+  {
+    "date": "2027-01-02",
+    "ticker": "KXNHLGAME-27JAN02VANUTA-UTA",
+    "team": "UTA",
+    "yes": 0.76,
+    "sport": "NHL",
+    "result": null,
+    "profit": null
+  },
+  {
+    "date": "2027-01-02",
+    "ticker": "KXNBAGAME-27JAN02DALATL-ATL",
+    "team": "Atlanta Hawks",
+    "yes": 0.68,
+    "sport": "NBA",
+    "result": null,
+    "profit": null
+  },
+  {
+    "date": "2027-01-02",
+    "ticker": "KXNBAGAME-27JAN02BKNGSW-GSW",
+    "team": "Golden State Warriors",
+    "yes": 0.73,
     "sport": "NBA",
     "result": null,
     "profit": null
